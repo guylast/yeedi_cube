@@ -1,5 +1,10 @@
 # Yeedi Cube for Home Assistant
 
+[![Validate](https://github.com/guylast/yeedi_cube/actions/workflows/validate.yml/badge.svg)](https://github.com/guylast/yeedi_cube/actions/workflows/validate.yml)
+[![Latest release](https://img.shields.io/github/v/release/guylast/yeedi_cube)](https://github.com/guylast/yeedi_cube/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/guylast/yeedi_cube/total)](https://github.com/guylast/yeedi_cube/releases)
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/guylast/yeedi_cube#install-with-hacs)
+
 ![Yeedi Cube icon](custom_components/yeedi_cube/brand/icon.png)
 
 A Home Assistant custom integration for the Yeedi Cube (`6r6dbt`), installable through HACS.
