@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yeedi Cube",
+        "description": "Connect your Yeedi account.",
+        "data": {
+          "username": "Email",
+          "password": "Password",
+          "country": "Country code",
+          "auth_domain": "Auth domain",
+          "device_class": "Device class",
+          "device_nick": "Device nickname"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect or no matching vacuum was found.",
+      "missing_library": "The patched deebot_client library is not installed in Home Assistant.",
+      "unknown": "Unexpected error"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": { "name": "Battery" },
+      "clean_report": { "name": "Clean report" },
+      "charge_state": { "name": "Charge state" },
+      "clean_speed": { "name": "Clean speed" },
+      "water_level": { "name": "Water level" },
+      "mop_attached": { "name": "Mop attached" },
+      "brush_life": { "name": "Brush life" },
+      "filter_life": { "name": "Filter life" },
+      "side_brush_life": { "name": "Side brush life" },
+      "last_clean_area": { "name": "Last clean area" },
+      "last_clean_time": { "name": "Last clean time" },
+      "total_clean_area": { "name": "Total clean area" },
+      "total_clean_time": { "name": "Total clean time" },
+      "total_cleanings": { "name": "Total cleanings" }
+    },
+    "select": {
+      "fan_speed": { "name": "Fan speed" },
+      "water_amount": { "name": "Water amount" }
+    },
+    "button": {
+      "pause": { "name": "Pause" },
+      "locate": { "name": "Locate" }
+    }
+  }
+}
