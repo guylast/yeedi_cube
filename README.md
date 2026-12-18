@@ -9,6 +9,12 @@
 
 A Home Assistant custom integration for the Yeedi Cube (`6r6dbt`), installable through HACS.
 
+## Version 0.1.2
+
+- Updates Yeedi cloud metadata from app version 1.3.0 to 1.5.0. Yeedi now
+  rejects the older login metadata with API error 0005.
+- Uses a stable cloud client ID across Home Assistant restarts.
+
 ## Features
 
 - Start, pause, stop, return-to-base, locate, and fan-speed controls

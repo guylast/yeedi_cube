@@ -82,7 +82,7 @@ _AUTH_CONFIGS = {
     AUTH_DOMAIN_YEEDI: AuthDomainConfiguration(
         domain=AUTH_DOMAIN_YEEDI,
         app_code="yd_global_e",
-        app_version="1.3.0",
+        app_version="1.5.0",
         user_login_auth_appkey="1581917520081",
         user_login_secret="ed5b3dd9a0253de7d90305d077eb5fee",  # noqa: S106
         get_auth_code_auth_appkey="1581923437995",
@@ -91,7 +91,7 @@ _AUTH_CONFIGS = {
         org_global="ECOYDWW",
         org_china="ECOYDCN",
         command_client_version="1.94.76",
-        command_app_version="1.3.0",
+        command_app_version="1.5.0",
     ),
 }
 

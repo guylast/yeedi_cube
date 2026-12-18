@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import logging
-import time
 from collections.abc import Callable
 from typing import Any
 
@@ -150,7 +149,9 @@ class YeediCubeHub:
 
         data = self.entry.data
         country = data[CONF_COUNTRY].upper()
-        cloud_device_id = md5(str(time.time()))
+        # Keep the cloud client identity stable across restarts. Rotating this ID
+        # makes Yeedi treat every Home Assistant startup as a different client.
+        cloud_device_id = md5(f"home-assistant-{data[CONF_USERNAME]}")
         session = async_get_clientsession(self.hass)
         rest = create_rest_config(
             session=session,
